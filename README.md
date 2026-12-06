@@ -103,7 +103,7 @@ gunicorn server:app
 1. Clone the repository and create a virtual environment:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/danishmirza-dev/ecommerce-api.git
 cd ecommerce-api
 python3 -m venv venv
 ```
