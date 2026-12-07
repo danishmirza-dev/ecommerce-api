@@ -143,9 +143,9 @@ $env:JWT_SECRET_KEY="your_jwt_secret_key"
 python server.py
 ```
 
-The API will then be available locally at `http://127.0.0.1:8001`
+The API will then be available locally at `http://127.0.0.1:5000`
 
-Swagger Documentation: `http://127.0.0.1:8001/apidocs/`
+Swagger Documentation: `http://127.0.0.1:5000/apidocs/`
 
 ## Live API
 
