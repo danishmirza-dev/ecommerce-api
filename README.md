@@ -149,8 +149,8 @@ Swagger Documentation: `http://127.0.0.1:5000/apidocs/`
 
 ## Live API
 
-- Open the deployed API: https://onrender.com
-- Swagger documentation: https://onrender.com
+- Open the deployed API: https://ecommerce-api-ckuv.onrender.com/
+- Swagger documentation: https://ecommerce-api-ckuv.onrender.com/apidocs/
 
 ## Author
 
