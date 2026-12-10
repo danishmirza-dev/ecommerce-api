@@ -1,4 +1,4 @@
-from flask import Flask
+from flask import Flask, jsonify, request
 from flask_jwt_extended import  JWTManager
 from flasgger import Swagger
 
@@ -45,6 +45,27 @@ with app.app_context():
 @app.route("/")
 def home():
     return {"message":"Ecommerce API is running"}
+
+@app.errorhandler(404)
+def route_not_found(error):
+    return jsonify({"error":"route not found"}), 404
+
+@app.errorhandler(405)
+def method_not_allowed(error):
+    return jsonify({"error":"method not allowed"}), 405
+
+@app.errorhandler(500)
+def server_error(error):
+    return jsonify({"error":"internal server error"}), 500
+
+@app.before_request
+def before_request():
+    print(request.path, request.method)
+
+@app.after_request
+def after_request(response):
+    print(response.status_code)
+    return response
 
 if __name__=="__main__":
     app.run(debug=True)
