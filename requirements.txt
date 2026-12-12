@@ -4,4 +4,4 @@ flask-jwt-extended
 psycopg[binary]
 flasgger
 requests
-gunicorn
+gunicornpytest==9.2.0
