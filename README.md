@@ -1,6 +1,6 @@
 # E-Commerce API
 
-A RESTful E-Commerce API built with Flask and PostgreSQL, featuring JWT authentication, role-based access (RBAC), shopping cart and order management, Swagger API documentation, and production deployment on Render.
+A RESTful E-Commerce API built with Flask and PostgreSQL, featuring JWT authentication, role-based access (RBAC), shopping cart and order management, Swagger API documentation, automated testing with Pytest, Docker containerization, and production deployment on Render.
 
 ## Features
 
@@ -14,8 +14,10 @@ A RESTful E-Commerce API built with Flask and PostgreSQL, featuring JWT authenti
 - Input validation
 - Category-Product and User-Cart-Order relationships
 - Swagger API documentation
-- Production deployment with Gunicorn
-- Deployed PostgreSQL database on Render
+- Isolated automated test suite with Pytest
+- Multi-container orchestration with Docker and Docker Compose
+- Deployed PostgreSQL database on Neon
+- Production deployment with Gunicorn on Render
 
 ## Tech Stack
 
@@ -24,9 +26,12 @@ A RESTful E-Commerce API built with Flask and PostgreSQL, featuring JWT authenti
 - Flask-SQLAlchemy
 - Flask-JWT-Extended
 - PostgreSQL
+- Neon
 - Psycopg
 - Flasgger
 - Gunicorn
+- Docker & Docker Compose
+- Pytest
 - Render
 
 ## Project Structure
@@ -48,10 +53,13 @@ ecommerce_api/
   - services/
   - utils/
     - validation.py
+  - .dockerignore
+  - .gitignore
+  - Dockerfile
+  - docker-compose.yml
+  - README.md
   - requirements.txt
   - server.py
-  - .gitignore
-  - README.md
 ```
 
 ## Authentication
@@ -86,7 +94,7 @@ You can use Swagger UI to authenticate and test the API endpoints.
 
 The application uses PostgreSQL with SQLAlchemy.
 
-The production database is hosted on Render.
+The production database is hosted on Neon.
 
 ## Deployment
 
@@ -99,6 +107,21 @@ gunicorn server:app
 ```
 
 ## Running Locally
+
+### Option 1: Using Docker Compose
+
+1. Clone the repository and start all services:
+   ```bash
+   git clone https://github.com/danishmirza-dev/ecommerce-api.git
+   cd ecommerce-api
+   docker compose up --build -d
+
+2. To stop and remove containers:
+   ```bash
+   docker compose down
+   ```
+
+### Option 2: Manual Local Setup
 
 1. Clone the repository and create a virtual environment:
 
@@ -146,6 +169,12 @@ python server.py
 The API will then be available locally at `http://127.0.0.1:5000`
 
 Swagger Documentation: `http://127.0.0.1:5000/apidocs/`
+
+## Running Tests
+
+```bash
+python -m pytest -v
+```
 
 ## Live API
 
