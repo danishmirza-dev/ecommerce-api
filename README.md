@@ -130,7 +130,7 @@ git clone https://github.com/danishmirza-dev/ecommerce-api.git
 cd ecommerce-api
 python3 -m venv venv
 ```
-Activate the virtual environment:
+2. Activate the virtual environment:
 
 - **Windows:**
   ```bash
@@ -141,13 +141,13 @@ Activate the virtual environment:
   source venv/bin/activate
   ```
   
-2. Install the dependencies:
+3. Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Set the required environment variables:
+4. Set the required environment variables:
 
 - **Linux / WSL:**
 ```bash
@@ -160,7 +160,7 @@ $env:DATABASE_URI="your_postgresql_database_uri"
 $env:JWT_SECRET_KEY="your_jwt_secret_key"
 ```
 
-4. Run the application:
+5. Run the application:
 
 ```bash
 python server.py
