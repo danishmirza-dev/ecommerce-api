@@ -1,6 +1,6 @@
 # E-Commerce API
 
-Backend REST API for an E-Commerce platform built with Flask and PostgreSQL, featuring JWT authentication, role-based access (RBAC), shopping cart and order management, Swagger API documentation, automated testing with Pytest, Docker Compose setup, and production deployment on Render.
+Backend REST API for an E-Commerce platform built with Flask and PostgreSQL, featuring JWT authentication, role-based access (RBAC), shopping cart and order workflows. Includes Swagger API documentation, automated testing with Pytest, Docker Compose setup, and production deployment on Render.
 
 ## Features
 
