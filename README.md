@@ -181,6 +181,8 @@ python -m pytest -v
 - Open the deployed API: https://ecommerce-api-ckuv.onrender.com/
 - Swagger documentation: https://ecommerce-api-ckuv.onrender.com/apidocs/
 
+> **Note:** Hosted on Render's free tier; the first request after inactivity may take ~20-30 seconds to wake up.
+
 ## Author
 
 Danish Beg
